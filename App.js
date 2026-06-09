@@ -23,5 +23,3 @@ function App () {
 }
 
 ReactDOM.render(<App />, document.getElementById("root"));
-
-//We should be rendering here the pokecards, multiple pokecards to ultimately render the pokedex. However, we're using Pokedex.js to store the data. 
