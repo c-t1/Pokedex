@@ -1,0 +1,20 @@
+.pokedex{
+    display: grid; 
+    grid-template-columns: repeat(4, 1fr);  /*Places them into 4 equal columns */
+    gap: 16px; /* space between cards */
+    padding: 20px;
+}
+
+.card{
+    background-color: lightblue;
+    border: 4px solid #fc0404;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+}
+
+h1{
+    text-align: center;
+    }
+
+/* Further Ideas for further improvement, add animation on mouse hover for images or cards image moves, button creates a shadow, etc. Add more styling on the Type, EXP, as well in the future.  */
